@@ -21,7 +21,7 @@
 | **[@ai-zen/live2d-copilot](https://github.com/ai-zen/live2d-copilot)** | AI 桌宠 · ★19 |
 | **[@ai-zen/agents](https://github.com/ai-zen/agents)** | 模块化 LLM Agent 框架，从核心库到 CLI 与 Web UI 的全栈方案 |
 | **[@ai-zen/cli](https://github.com/ai-zen/cli)** | AI agents 的命令行界面，基于 `@ai-zen/agents-core`：交互式对话终端，内置文件系统工具、MCP 协议集成、子 Agent 编排与技能管理 |
-| **[@ai-zen/async-queue](https://github.com/ai-zen/async-queue)** | 实现 `Symbol.asyncIterator` 的异步队列，可直接用于 `for await...of`，支持单或多个消费者并发处理 · ★3 |
+| **[@ai-zen/async-queue](https://github.com/ai-zen/async-queue)** | 多生产者多消费者（MCMP）异步队列：`for await` 逐条消费、`takeAll` 按批取走并可传过滤条件，自带输入/输出阀门与背压控制 · ★3 |
 
 ## 技术栈
 
